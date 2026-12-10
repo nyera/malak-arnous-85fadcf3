@@ -71,7 +71,7 @@ function ZohoForm() {
   }, []);
   const field = "w-full rounded-xl border border-input bg-wb-cream/50 px-4 py-3 text-[15px] text-foreground placeholder:text-muted-foreground focus:border-wb-rose focus:outline-none focus:ring-2 focus:ring-wb-rose/30";
   return (
-    <form action="https://webinar.zoho.com/meeting/WebForm" name="WebForm5774894000000017011" method="POST" acceptCharset="UTF-8" target="_blank" className="space-y-3" onSubmit={(event) => {
+    <form action="https://webinar.zoho.com/meeting/WebForm" name="WebForm5774894000000034011" method="POST" acceptCharset="UTF-8" target="_blank" className="space-y-3" onSubmit={(event) => {
       const form = event.currentTarget;
       const result = z.object({
         NAME: z.string().trim().min(1).max(40),
@@ -89,12 +89,12 @@ function ZohoForm() {
         if (input instanceof HTMLInputElement) input.value = value;
       }
     }}>
-      <input type="hidden" name="xnQsjsdp" value="a18cbe9e86c5266173c325ad5f8c6f009ae8610bc07998bc58d3667a10a163bc" />
+      <input type="hidden" name="xnQsjsdp" value="zkms115109000000142281feab007e8c02c3a3f301912474ee3be6644adaac5a1f30573e10c4f0b63a1fe70522d1a0c2" />
       <input type="hidden" name="zc_gad" value="" />
-      <input type="hidden" name="xmIwtLD" value="ec5760e3e35147b3274d6ac4d37a0eb7dcdd1a4917340fc3e7ad35fbb93e2f3864107b7ba0bcdd4a8fe9532d7c5ff4ce" />
+      <input type="hidden" name="xmIwtLD" value="zkms1151090000001422811c8651a3687dc41123c2e3e79672088519d17c4ccd38c6ab06feaaca147dddc4ee90892c1a217b7a94868fa162774f" />
       <input type="hidden" name="actionType" value="UmVnaXN0cmF0aW9ucw==" />
       <input type="hidden" name="returnURL" value="https://webinar.zoho.com/postregister" />
-      <input type="hidden" name="sysId" value="5774894000000017006" />
+      <input type="hidden" name="sysId" value="5774894000000034006" />
       <input type="hidden" name="isEmbedForm" value="true" />
       <input type="hidden" name="timezone" value={tz} />
       <label className="sr-only" htmlFor="wb-first">الاسم الأول</label>
